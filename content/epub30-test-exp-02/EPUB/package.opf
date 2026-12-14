@@ -2,7 +2,7 @@
 <package xmlns="http://www.idpf.org/2007/opf" version="3.0" unique-identifier="uid" xml:lang="en">
   <metadata xmlns:dc="http://purl.org/dc/elements/1.1/">
     <dc:identifier id="uid">com.github.epub-testsuite.epub30-test-exp-02-1.0.0</dc:identifier>
-    <dc:title>Accessibility Tests (Experimental)</dc:title>
+    <dc:title>Experimental Accessibility Tests 02</dc:title>
     <dc:description>Experimental accessibility tests for reading systems. The first tests are for read aloud: switching to the correct language voice, handling languages that are not supported, turning image alternative text on and off, and reading MathML expressions. Tests for other areas, such as non-visual reading and visual adjustments, may be added.</dc:description>
     <!-- repeat creator element for all contributors -->
     <dc:creator>DAISY Consortium</dc:creator>
